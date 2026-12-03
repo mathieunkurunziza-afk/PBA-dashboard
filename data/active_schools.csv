@@ -34,10 +34,10 @@ East,Ngoma,Gashanda,G.S.KANSANA,1,20,20,40,Yes,Yes,5,5,,0,,,Yes,2026-11-12
 East,Ngoma,Jarama,G.S JARAMA / TSS,1,11,7,18,Yes,Yes,2,2,,0,,,Yes,2026-11-12
 East,Ngoma,Karembo,E.S KABIRIZI,1,13,7,20,Yes,Yes,3,3,,0,,,Yes,2026-11-13
 East,Ngoma,Karembo,G.S KABIRIZI B / TSS,1,18,20,38,Yes,Yes,3,3,,0,,,Yes,2026-11-13
-East,Ngoma,Kazo,G.S.MULINJA,0,0,0,0,Yes,Yes,2,2,,0,,,Yes,
-East,Ngoma,Kibungo,G.S KIBUNGO A,0,0,0,0,Yes,Yes,8,8,,0,,,Yes,
+East,Ngoma,Kazo,G.S.MULINJA,1,3,3,6,Yes,Yes,2,2,,0,,,Yes,2026-11-25
+East,Ngoma,Kibungo,G.S KIBUNGO A,1,20,20,40,Yes,Yes,8,8,,0,,,Yes,2026-12-02
 East,Ngoma,Kibungo,G.S GAHIMA / TSS,1,20,20,40,Yes,Yes,4,4,,0,,,Yes,2026-12-01
-East,Ngoma,Kibungo,ASPEK,0,0,0,0,Yes,Yes,1,1,,0,,,Yes,
+East,Ngoma,Kibungo,ASPEK,1,20,20,40,Yes,Yes,1,1,,0,,,Yes,2026-11-26
 East,Ngoma,Mugesera,G.S NYANGE,1,20,20,40,Yes,Yes,5,3,2,0,,,Yes,2026-11-09
 East,Ngoma,Murama,G S   MVUMBA,1,20,20,40,Yes,Yes,1,1,,0,2026-10-28,,Yes,2026-11-06
 East,Ngoma,Mutenderi,G.S BARE,1,9,3,12,Yes,Yes,5,5,,0,,,Yes,2026-11-16
@@ -82,7 +82,7 @@ East,Rwamagana,Musha,GS DUHA,1,7,3,10,Yes,Yes,2,2,,0,,,Yes,2026-11-12
 East,Rwamagana,Musha,GS APAGIE MUSHA,1,8,5,13,Yes,Yes,5,5,,0,,,Yes,2026-11-12
 East,Rwamagana,Muyumbu,GS MUYUMBU,1,6,7,13,Yes,No,4,4,,0,,,Yes,2026-11-27
 East,Rwamagana,Muyumbu,GS BUJYUJYU,1,5,2,7,Yes,No,4,4,,0,,,Yes,2026-11-20
-East,Rwamagana,Muyumbu,GS MURAMA,1,5,10,15,Yes,No,2,2,,0,,,Yes,2026-11-17
+East,Rwamagana,Muyumbu,GS MURAMA,1,10,5,15,Yes,No,2,2,,0,,,Yes,2026-11-17
 East,Rwamagana,Mwulire,GS BICUMBI,1,9,20,29,Yes,Yes,3,3,,0,,,Yes,2026-11-12
 East,Rwamagana,Mwulire,GS MWULIRE I,1,10,8,18,Yes,Yes,2,2,,0,,,Yes,2026-11-10
 East,Rwamagana,Mwulire,GS CYIMBAZI / TSS,1,10,20,30,Yes,Yes,3,3,,0,,,Yes,2026-11-13
@@ -961,5 +961,5 @@ East,Gatsibo,Gitoki,Gs Kivuba ,1,16,21,37,,Yes,3,3,,0,,,,2026-11-10
 West,Karongi,Gishyita,Ngoma Adventist College of Health Sciences,1,8,1,9,Yes,Yes,5,5,,0,,,Yes,2026-11-19
 East,Kayonza,Kabare,G.S KIBURARA,1,5,6,11,Yes,No,1,1,,0,,,Yes,2026-11-20
 East,Gatsibo,Nyagihanga,GS Kagera,1,0,8,8,Yes,Yes,2,2,,0,,,Yes,2026-11-11
-South,Nyaruguru,Kibeho,Education Institute for Blind Children Kibeho,,,,,,No,2,2,,,,,,2026-11-19
-East,Bugesera,Ntarama,Rwanda children christian school,,,,,,No,7,7,,,,,,2026-11-12
+South,Nyaruguru,Kibeho,Education Institute for Blind Children Kibeho,1,8,1,9,,No,2,2,,0,,,,2026-11-19
+East,Bugesera,Ntarama,Rwanda children christian school,1,20,0,20,,No,7,7,,0,,,,2026-11-12
