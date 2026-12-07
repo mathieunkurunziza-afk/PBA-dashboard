@@ -887,7 +887,6 @@ North,Burera,Gatebe,GS RUYANGE II,1,0,22,22,Yes,Yes,2,2,,0,,,Yes,2026-11-12
 North,Burera,Gatebe,GS RWASA,1,20,13,33,Yes,Yes,1,1,,0,,,Yes,2026-11-16
 North,Burera,Gitovu,GS GICURA,1,49,40,89,Yes,Yes,4,4,,0,,,Yes,2026-11-13
 North,Burera,Gitovu,Gs Kiboga,0,0,0,0,Yes,Yes,1,1,,0,,,Yes,
-North,Burera,Gitovu,GS Gitovu,0,0,0,0,Yes,,,,,0,,,Yes,
 North,Burera,Kagogo,GS KAGOGO,1,13,10,23,Yes,Yes,2,2,,0,,,Yes,2026-11-11
 North,Burera,Kagogo,ES KAGOGO,1,20,25,45,Yes,Yes,11,11,,0,,,Yes,2026-11-20
 North,Burera,Kagogo,GS GITARE II / TSS,1,18,63,81,Yes,Yes,5,5,,0,,,Yes,2026-11-06
@@ -956,10 +955,11 @@ West,Nyabihu,Rambura,G.S RAMBURA (G),1,21,12,33,Yes,Yes,13,13,,0,,,Yes,2026-11-1
 West,Nyabihu,Rugera,GS GAKORO,1,16,79,95,Yes,Yes,3,3,,0,,,Yes,2026-11-20
 West,Nyabihu,Rurembo,GS RUREMBO,1,5,5,10,Yes,Yes,2,2,,0,,,Yes,2026-11-11
 West,Nyabihu,Shyira,G.S SHYIRA,1,7,1,8,Yes,Yes,5,5,,0,,,Yes,2026-11-20
-Kigali,Nyarugenge,Nyarugenge,ALHIDAYAT ISLAMIC INSTITUTE,1,10,17,27,,Yes,1,1,,0,,,,2026-11-06
+Kigali,Nyarugenge,Nyarugenge,ALHIDAYAT ISLAMIC INSTITUTE,1,10,17,27,Yes,Yes,1,1,,0,,,Yes,2026-11-06
 East,Gatsibo,Gitoki,Gs Kivuba ,1,16,21,37,,Yes,3,3,,0,,,,2026-11-10
-West,Karongi,Gishyita,Ngoma Adventist College of Health Sciences,1,8,1,9,Yes,Yes,5,5,,0,,,Yes,2026-11-19
+West,Karongi,Gishyita,Ngoma Adventist College of Health Sciences,1,8,1,9,,Yes,5,5,,0,,,,2026-11-19
 East,Kayonza,Kabare,G.S KIBURARA,1,5,6,11,Yes,No,1,1,,0,,,Yes,2026-11-20
 East,Gatsibo,Nyagihanga,GS Kagera,1,0,8,8,Yes,Yes,2,2,,0,,,Yes,2026-11-11
-South,Nyaruguru,Kibeho,Education Institute for Blind Children Kibeho,1,8,1,9,,No,2,2,,0,,,,2026-11-19
+South,Nyaruguru,Kibeho,Education Institute for Blind Children Kibeho,1,8,1,9,Yes,No,2,2,,0,,,Yes,2026-11-19
 East,Bugesera,Ntarama,Rwanda children christian school,1,20,0,20,,No,7,7,,0,,,,2026-11-12
+,,,,0,0,0,0,#N/A,,,,,0,,,,
